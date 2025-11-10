@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <div class="left-box">
+            <h1>Register for Events</h1>
+            <p>Join exciting college events and competitions. Stay updated and be a part of it!</p>
+            <h2>RITIK SINGH</h2>
+            <p>Roll No - 202310101110006</p>
+            <h2>Ayush Verma</h2>
+            <p>Roll No - 202310101110027</p>
+            <h1>DBMS - Innovative IT</h1>
+
+            <div class="social-icons">
+                <i>🌐</i> <i>📷</i> <i>🐦</i> <i>🎥</i>
+            </div>
+        </div>
+
+        <div class="right-box">
+            <h2>Sign Up</h2>
+
+            <form id="regForm">
+
+                <input type="text" id="name" placeholder="Full Name *" required>
+                <input type="text" id="roll_no" placeholder="Roll No *" required>
+                <input type="email" id="email" placeholder="Email *" required>
+                <input type="text" id="branch" placeholder="Branch">
+                <input type="text" id="department" placeholder="Department">
+
+               
+                <input type="tel" id="phone" placeholder="Phone" maxlength="10"
+                       oninput="this.value = this.value.replace(/[^0-9]/g,'')" required>
+
+                <input type="text" id="event_name" placeholder="Event Name *" required>
+
+                <button type="submit">Register →</button>
+            </form>
+
+            <p id="successMsg" class="success"></p>
+
+            <hr>
+
+            <button id="refreshBtn" class="btn-small">Refresh List</button>
+
+        </div>
+    </div>
+
+    <h2 class="table-title">Registered Participants</h2>
+
+    <table id="listTable">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Roll No</th> 
+                <th>Email</th>
+                <th>Branch</th>
+                <th>Dept</th>
+                <th>Phone</th>
+                <th>Event</th>
+                <th>Time</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>

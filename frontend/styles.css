@@ -1,0 +1,211 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #111, #2b0033, #4c004d);
+    color: white;
+}
+
+/* Main split container */
+.main-container {
+    width: 90%;
+    margin: 30px auto;
+    display: flex;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0px 0px 25px rgba(0,0,0,0.4);
+}
+
+/* Left Section */
+.left-box {
+    flex: 1;
+    padding: 50px;
+    background: url('https://images.wallpaperscraft.com/image/single/lake_pier_bridge_138062_1280x720.jpg') center/cover no-repeat;
+    backdrop-filter: blur(4px);
+}
+
+.left-box h1 {
+    font-size: 45px;
+    font-weight: 600;
+}
+
+.left-box p {
+    font-size: 17px;
+    opacity: 0.9;
+    width: 80%;
+}
+
+.social-icons {
+    margin-top: 20px;
+    font-size: 25px;
+}
+
+/* Right form box */
+.right-box {
+    flex: 1;
+    padding: 50px;
+    background: rgba(0,0,0,0.5);
+}
+
+.right-box h2 {
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+input {
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: rgba(255,255,255,0.1);
+    color: white;
+    font-size: 15px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #ff0066;
+    border-radius: 10px;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff3385;
+}
+
+.success {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #00ff99;
+}
+
+/* Table */
+.table-title {
+    margin-left: 5%;
+    margin-top: 40px;
+}
+
+table {
+    width: 90%;
+    margin: 10px auto;
+    border-collapse: collapse;
+    background: rgba(255,255,255,0.08);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    text-align: left;
+}
+
+th {
+    background: rgba(255,255,255,0.1);
+}
+
+.btn-small {
+    width: 150px;
+    background: #0099ff;
+}
+
+.btn-small:hover {
+    background: #00bbff;
+}
+
+/* ✅ RESPONSIVE DESIGN */
+
+/* Tablets (max-width: 992px) */
+@media (max-width: 992px) {
+    .main-container {
+        flex-direction: column;
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    .left-box, .right-box {
+        width: 100%;
+        padding: 35px;
+        text-align: center;
+    }
+
+    .left-box p {
+        width: 100%;
+    }
+
+    .left-box h1 {
+        font-size: 36px;
+    }
+
+    .right-box h2 {
+        font-size: 28px;
+    }
+
+    table {
+        width: 95%;
+    }
+}
+
+/* Mobile (max-width: 600px) */
+@media (max-width: 600px) {
+    .main-container {
+        flex-direction: column;
+        border-radius: 12px;
+    }
+
+    .left-box {
+        padding: 25px;
+        background-position: center;
+    }
+
+    .left-box h1 {
+        font-size: 28px;
+        margin-bottom: 10px;
+    }
+
+    .left-box p {
+        font-size: 15px;
+        width: 100%;
+    }
+
+    .social-icons {
+        font-size: 20px;
+    }
+
+    .right-box {
+        padding: 25px;
+    }
+
+    input {
+        padding: 10px;
+        font-size: 14px;
+        border-radius: 6px;
+    }
+
+    button {
+        padding: 10px;
+        font-size: 16px;
+    }
+
+    .table-title {
+        margin-left: 3%;
+        font-size: 22px;
+    }
+
+    table {
+        width: 95%;
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 7px;
+    }
+}
